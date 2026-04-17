@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cv-bg: #f4f8fb;
+  --cv-surface: #ffffff;
+  --cv-border: #dce7ef;
+  --cv-text: #0f2436;
+  --cv-muted: #50677a;
+  --cv-accent: #0b8f8f;
+  --cv-accent-soft: #d7f2ec;
+  --cv-danger: #c94f5d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: var(--cv-text);
+  background: radial-gradient(circle at 20% 0%, rgba(11, 143, 143, 0.07), transparent 35%), var(--cv-bg);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Space Grotesk", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.grid-lines {
+  background-image: linear-gradient(to right, rgba(80, 103, 122, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(80, 103, 122, 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
